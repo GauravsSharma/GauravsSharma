@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 236" width="630" height="236" role="img" aria-label="Project Hue: Color theme studio for Claude.">
+  <style><![CDATA[
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("data:font/woff2;base64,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") format('woff2');
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("data:font/woff2;base64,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") format('woff2');
+}
+* {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+text {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+.projSq {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: projPop 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+}
+@keyframes projPop {
+  0% { opacity: 0; transform: scale(0.25); }
+  5%, 84% { opacity: 1; transform: scale(1); }
+  92%, 100% { opacity: 0; transform: scale(0.25); }
+}
+.projItem {
+  animation: projSlide 12s ease-out infinite both;
+}
+@keyframes projSlide {
+  0% { opacity: 0; transform: translateY(6px); }
+  6%, 84% { opacity: 1; transform: translateY(0); }
+  92%, 100% { opacity: 0; transform: translateY(4px); }
+}
+
+]]></style>
+  
+  <rect x="1" y="1" width="628" height="234" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+  <g class="projItem" style="animation-delay:0.08s">
+    <rect x="30" y="28" width="14" height="14" rx="3" fill="#FF5A5E"/>
+    <text x="54" y="42" font-size="21" font-weight="700" fill="#FBF3EC">Hue</text>
+  </g>
+  <rect class="projSq" style="animation-delay:0.25s" x="554" y="30" width="10" height="10" rx="2" fill="#9A1218"/><rect class="projSq" style="animation-delay:0.33s" x="568" y="30" width="10" height="10" rx="2" fill="#E1141A"/><rect class="projSq" style="animation-delay:0.41s" x="582" y="30" width="10" height="10" rx="2" fill="#FF5A5E"/>
+  
+  <line x1="30" y1="60" x2="600" y2="60" stroke="#2E1A1C" stroke-width="1"/>
+  <g class="projItem" style="animation-delay:0.20s">
+    <text x="30" y="96" font-size="14" font-weight="400" fill="#A98F8B">Color theme studio for Claude.</text>
+  </g>
+  <g class="projItem" style="animation-delay:0.30s">
+    <rect x="30" y="188" width="11" height="11" rx="2.5" fill="#E1141A"/>
+    <text x="48" y="198" font-size="13" font-weight="700" fill="#FBF3EC">TODO</text>
+  </g>
+  
+      <g class="projItem" style="animation-delay:0.45s">
+        <rect x="550.8" y="182" width="51.2" height="24" rx="5" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+        <text x="576.4" y="198" text-anchor="middle" font-size="11.5" font-weight="700" fill="#A98F8B">TODO</text>
+      </g>
+    
+
+      <g class="projItem" style="animation-delay:0.35s">
+        <rect x="491.59999999999997" y="182" width="51.2" height="24" rx="5" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+        <text x="517.1999999999999" y="198" text-anchor="middle" font-size="11.5" font-weight="700" fill="#A98F8B">TODO</text>
+      </g>
+    
+
+</svg>

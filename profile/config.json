@@ -1,0 +1,124 @@
+{
+  "username": "gauravssharma",
+  "headerName": "gaurav",
+  "role": "AI Fullstack Developer",
+  "location": "Agra, India",
+  "avatar": {
+    "path": "profile/avatar.jpeg",
+    "gridSize": 40,
+    "crop": {
+      "left": 0.27,
+      "top": 0.18,
+      "width": 0.46,
+      "height": 0.48
+    }
+  },
+  "about": [
+    {
+      "message": "Building Hue: Color theme studio for Claude",
+      "date": "2026"
+    },
+    {
+      "message": "Learning genAI, Agentic AI",
+      "date": "2026"
+    },
+    {
+      "message": "Shipped Syntra: An AI powered customer support chat bot",
+      "date": "2026"
+    },
+    {
+      "message": "Started as a Fullstack Developer Intern at Unizoy",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    "React",
+    "Next.js",
+    "Node.js",
+    "Express.js",
+    "TypeScript",
+    "JavaScript",
+    "MongoDB",
+    "PostgreSQL",
+    "Prisma",
+    "Redis",
+    "Kafka",
+    "Socket.io",
+    "Docker",
+    "AWS",
+    "Nginx",
+    "Gemini API"
+  ],
+  "projects": [
+    {
+      "name": "Syntra",
+      "link": "https://github.com/GauravsSharma/Syntra_server",
+      "description": "Multi-tenant AI customer support platform with RAG chatbots trained on your URLs and CSVs.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "PostgreSQL", "Gemini"]
+    },
+    {
+      "name": "Riwaz",
+      "link": "https://github.com/GauravsSharma/riwaz_microservices",
+      "description": "E-commerce platform split into 7 microservices that talk through Kafka.",
+      "language": "JavaScript",
+      "tags": ["Microservices", "Kafka", "Docker"]
+    },
+    {
+      "name": "SOS-Connect",
+      "link": "https://github.com/Akbarkhan2266/sos_connect",
+      "description": "Real-time emergency response platform that matches victims with nearby volunteers, built in 2 days at a hackathon.",
+      "language": "TypeScript",
+      "tags": ["Kafka", "Redis", "Socket.io"]
+    },
+    {
+      "name": "Hue",
+      "link": "TODO repo",
+      "description": "Color theme studio for Claude.",
+      "language": "TODO",
+      "tags": ["TODO", "TODO"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@_gaurav_sharma_99",
+      "url": "https://www.instagram.com/_gaurav_sharma_99/",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@GauravsSharma",
+      "url": "https://github.com/GauravsSharma",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "gaurav-sharma",
+      "url": "https://linkedin.com/in/gaurav-sharma-ab1660233",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "gauravsharma16072001@gmail.com",
+      "url": "mailto:gauravsharma16072001@gmail.com",
+      "icon": "email"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondaryText": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondaryText": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}

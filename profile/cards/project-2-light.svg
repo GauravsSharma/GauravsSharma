@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 236" width="630" height="236" role="img" aria-label="Project Riwaz: E-commerce platform split into 7 microservices that talk through Kafka.">
+  <style><![CDATA[
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("data:font/woff2;base64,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") format('woff2');
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("data:font/woff2;base64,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") format('woff2');
+}
+* {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+text {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+.projSq {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: projPop 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+}
+@keyframes projPop {
+  0% { opacity: 0; transform: scale(0.25); }
+  5%, 84% { opacity: 1; transform: scale(1); }
+  92%, 100% { opacity: 0; transform: scale(0.25); }
+}
+.projItem {
+  animation: projSlide 12s ease-out infinite both;
+}
+@keyframes projSlide {
+  0% { opacity: 0; transform: translateY(6px); }
+  6%, 84% { opacity: 1; transform: translateY(0); }
+  92%, 100% { opacity: 0; transform: translateY(4px); }
+}
+
+]]></style>
+  
+  <rect x="1" y="1" width="628" height="234" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
+  <g class="projItem" style="animation-delay:0.08s">
+    <rect x="30" y="28" width="14" height="14" rx="3" fill="#9A0B10"/>
+    <text x="54" y="42" font-size="21" font-weight="700" fill="#1E0B0C">Riwaz</text>
+  </g>
+  <rect class="projSq" style="animation-delay:0.15s" x="534" y="30" width="10" height="10" rx="2" fill="#F08A80"/><rect class="projSq" style="animation-delay:0.23s" x="548" y="30" width="10" height="10" rx="2" fill="#E1141A"/><rect class="projSq" style="animation-delay:0.31s" x="562" y="30" width="10" height="10" rx="2" fill="#9A0B10"/>
+  <path d="M 592 39 L 602 29 M 594 29 L 602 29 L 602 37" fill="none" stroke="#7A5E5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="30" y1="60" x2="600" y2="60" stroke="#EAD3CC" stroke-width="1"/>
+  <g class="projItem" style="animation-delay:0.20s">
+    <text x="30" y="96" font-size="14" font-weight="400" fill="#7A5E5A">E-commerce platform split into 7 microservices that talk</text>
+<text x="30" y="119" font-size="14" font-weight="400" fill="#7A5E5A">through Kafka.</text>
+  </g>
+  <g class="projItem" style="animation-delay:0.30s">
+    <rect x="30" y="188" width="11" height="11" rx="2.5" fill="#F1E05A"/>
+    <text x="48" y="198" font-size="13" font-weight="700" fill="#1E0B0C">JavaScript</text>
+  </g>
+  
+      <g class="projItem" style="animation-delay:0.55s">
+        <rect x="535.2" y="182" width="66.8" height="24" rx="5" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+        <text x="568.6" y="198" text-anchor="middle" font-size="11.5" font-weight="700" fill="#7A5E5A">Docker</text>
+      </g>
+    
+
+      <g class="projItem" style="animation-delay:0.45s">
+        <rect x="468.20000000000005" y="182" width="59" height="24" rx="5" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+        <text x="497.70000000000005" y="198" text-anchor="middle" font-size="11.5" font-weight="700" fill="#7A5E5A">Kafka</text>
+      </g>
+    
+
+      <g class="projItem" style="animation-delay:0.35s">
+        <rect x="338.80000000000007" y="182" width="121.39999999999999" height="24" rx="5" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+        <text x="399.50000000000006" y="198" text-anchor="middle" font-size="11.5" font-weight="700" fill="#7A5E5A">Microservices</text>
+      </g>
+    
+
+</svg>
